@@ -1,0 +1,41 @@
+
+      }
+
+      else{
+
+        alert("Geolocation not supported");
+
+      }
+
+    }
+
+    // DYNAMIC BACKGROUND
+    function changeBackground(temp){
+
+      if(temp <= 15){
+
+        document.body.style.background =
+        "linear-gradient(135deg,#74ebd5,#ACB6E5)";
+
+      }
+
+      else if(temp > 15 && temp <= 30){
+
+        document.body.style.background =
+        "linear-gradient(135deg,#f6d365,#fda085)";
+
+      }
+
+      else{
+
+        document.body.style.background =
+        "linear-gradient(135deg,#ff512f,#dd2476)";
+
+      }
+
+    }
+
+  </script>
+
+</body>
+</html>
